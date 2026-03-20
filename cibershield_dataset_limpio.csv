@@ -1,0 +1,501 @@
+empleado_id,departamento,nivel,ciudad,antiguedad_meses,capacitaciones,horas_semana,simulacros,score_previo,dispositivo,vpn_uso,cayo_phishing
+EMP0001,TI,Senior,Bogotá,48,7,34,2,69.0,Personal,Siempre,0
+EMP0002,Legal,Semi-Senior,Medellín,66,2,37,2,22.0,Personal,A veces,1
+EMP0003,Operaciones,Semi-Senior,Barranquilla,70,0,51,0,56.0,Mixto,Siempre,1
+EMP0004,Ventas,Senior,Cali,28,4,30,2,48.0,Mixto,Siempre,0
+EMP0005,Finanzas,Senior,Barranquilla,117,3,39,1,26.0,Corporativo,Nunca,0
+EMP0006,Finanzas,Junior,Cali,93,4,43,0,36.0,Corporativo,A veces,1
+EMP0007,Finanzas,Directivo,Cali,26,5,34,2,52.0,Corporativo,Siempre,0
+EMP0008,Marketing,Senior,Barranquilla,25,1,26,4,75.0,Corporativo,Nunca,0
+EMP0009,Ventas,Directivo,Bogotá,12,4,40,2,41.0,Personal,Siempre,0
+EMP0010,Operaciones,Senior,Medellín,5,1,45,1,79.0,Mixto,Nunca,0
+EMP0011,Finanzas,Semi-Senior,Bogotá,98,4,33,3,56.0,Corporativo,Siempre,0
+EMP0012,Legal,Semi-Senior,Bucaramanga,48,0,40,2,81.0,Personal,Siempre,1
+EMP0013,Marketing,Directivo,Bucaramanga,37,0,37,3,42.0,Mixto,Siempre,0
+EMP0014,RRHH,Senior,Bogotá,79,7,24,4,54.0,Corporativo,Siempre,0
+EMP0015,RRHH,Junior,Cali,44,0,22,2,62.0,Corporativo,Siempre,1
+EMP0016,RRHH,Junior,Bucaramanga,100,7,42,0,51.0,Corporativo,A veces,1
+EMP0017,RRHH,Semi-Senior,Bogotá,15,0,45,3,74.0,Corporativo,Nunca,1
+EMP0018,Ventas,Senior,Medellín,43,0,43,4,,Mixto,Nunca,1
+EMP0019,TI,Directivo,Barranquilla,48,0,38,0,100.0,Corporativo,Siempre,0
+EMP0020,RRHH,Junior,Bogotá,87,1,44,0,72.0,Corporativo,A veces,1
+EMP0021,Ventas,Semi-Senior,Cali,70,3,40,0,51.0,Corporativo,Siempre,1
+EMP0022,Finanzas,Semi-Senior,Bogotá,46,7,31,0,43.0,Mixto,Siempre,1
+EMP0023,RRHH,Directivo,Bucaramanga,114,4,52,2,37.0,Corporativo,A veces,1
+EMP0024,TI,Senior,Bucaramanga,108,0,23,2,67.0,Corporativo,A veces,0
+EMP0025,Ventas,Senior,Bucaramanga,43,1,26,2,74.0,Corporativo,Siempre,0
+EMP0026,Operaciones,Semi-Senior,Medellín,109,1,41,4,51.0,Corporativo,Siempre,1
+EMP0027,RRHH,Semi-Senior,Barranquilla,21,1,52,4,77.0,Corporativo,Nunca,0
+EMP0028,Ventas,Junior,Barranquilla,23,7,36,4,36.0,Personal,Siempre,0
+EMP0029,Ventas,Junior,Bogotá,107,3,43,1,33.0,Corporativo,A veces,0
+EMP0030,Finanzas,Senior,Barranquilla,119,7,53,4,91.0,Corporativo,A veces,0
+EMP0031,Ventas,Senior,Bogotá,80,4,47,2,66.0,Mixto,Siempre,0
+EMP0032,Finanzas,Directivo,Medellín,47,3,41,2,82.0,Corporativo,Siempre,0
+EMP0033,Finanzas,Directivo,Bogotá,117,2,36,1,37.0,Corporativo,A veces,1
+EMP0034,Legal,Semi-Senior,Bogotá,15,6,53,1,36.0,Corporativo,Nunca,1
+EMP0035,Legal,Senior,Bogotá,25,1,25,4,47.0,Mixto,A veces,0
+EMP0036,Marketing,Directivo,Cali,36,7,25,3,38.0,Corporativo,A veces,0
+EMP0037,RRHH,Senior,Bogotá,75,2,53,1,69.0,Mixto,Nunca,1
+EMP0038,Finanzas,Junior,Cali,51,5,20,0,39.0,Mixto,Nunca,0
+EMP0039,Operaciones,Semi-Senior,Bogotá,15,7,29,2,31.0,Corporativo,A veces,0
+EMP0040,Ventas,Junior,Bogotá,68,0,40,0,57.0,Mixto,A veces,1
+EMP0041,Finanzas,Directivo,Medellín,21,6,24,2,29.0,Corporativo,A veces,0
+EMP0042,Ventas,Semi-Senior,Cali,13,0,21,2,19.0,Corporativo,A veces,1
+EMP0043,Finanzas,Junior,Bogotá,86,3,41,1,57.0,Mixto,A veces,0
+EMP0044,Marketing,Senior,Medellín,19,6,21,1,20.0,Personal,A veces,0
+EMP0045,RRHH,Semi-Senior,Barranquilla,34,7,29,0,70.0,Personal,Siempre,1
+EMP0046,Operaciones,Semi-Senior,Medellín,78,4,53,2,27.0,Corporativo,A veces,0
+EMP0047,RRHH,Junior,Bogotá,68,2,35,0,10.0,Corporativo,Siempre,1
+EMP0048,Ventas,Senior,Bogotá,112,4,41,3,49.0,Mixto,Siempre,0
+EMP0049,Ventas,Semi-Senior,Barranquilla,117,7,31,0,57.0,Corporativo,Siempre,0
+EMP0050,RRHH,Senior,Bogotá,52,3,43,4,64.0,Corporativo,A veces,0
+EMP0051,Legal,Semi-Senior,Barranquilla,110,0,29,0,58.0,Corporativo,A veces,0
+EMP0052,Operaciones,Senior,Medellín,27,6,54,4,33.0,Corporativo,Siempre,0
+EMP0053,Legal,Semi-Senior,Bucaramanga,29,4,51,4,69.0,Mixto,A veces,0
+EMP0054,Marketing,Semi-Senior,Cali,111,7,26,4,74.0,Corporativo,A veces,0
+EMP0055,Ventas,Senior,Bucaramanga,28,4,40,3,30.0,Mixto,Siempre,0
+EMP0056,Legal,Semi-Senior,Bogotá,35,7,39,0,51.0,Corporativo,A veces,0
+EMP0057,Finanzas,Junior,Cali,8,0,45,0,49.0,Personal,Nunca,0
+EMP0058,RRHH,Junior,Medellín,16,6,23,3,59.0,Corporativo,Nunca,0
+EMP0059,Finanzas,Senior,Medellín,106,2,41,2,50.0,Corporativo,A veces,1
+EMP0060,TI,Semi-Senior,Medellín,36,0,34,1,53.0,Corporativo,A veces,0
+EMP0061,TI,Senior,Barranquilla,30,4,40,0,67.0,Corporativo,Siempre,0
+EMP0062,RRHH,Junior,Bucaramanga,18,2,34,1,32.0,Corporativo,Siempre,1
+EMP0063,Marketing,Junior,Cali,2,7,41,3,69.0,Mixto,Siempre,0
+EMP0064,TI,Junior,Medellín,49,2,47,2,77.0,Personal,Nunca,1
+EMP0065,RRHH,Semi-Senior,Medellín,77,7,33,2,87.0,Corporativo,Siempre,0
+EMP0066,Ventas,Semi-Senior,Cali,4,0,46,2,12.0,Corporativo,Siempre,0
+EMP0067,Finanzas,Semi-Senior,Bogotá,90,4,47,3,51.0,Corporativo,Nunca,0
+EMP0068,Marketing,Semi-Senior,Bogotá,89,3,45,4,,Personal,Nunca,1
+EMP0069,Finanzas,Directivo,Bogotá,94,4,21,4,6.0,Mixto,Nunca,1
+EMP0070,Legal,Semi-Senior,Bogotá,75,7,44,1,,Mixto,Siempre,0
+EMP0071,Operaciones,Semi-Senior,Bogotá,7,1,22,4,47.0,Corporativo,Siempre,0
+EMP0072,RRHH,Senior,Bogotá,95,6,27,4,60.0,Corporativo,A veces,1
+EMP0073,Finanzas,Semi-Senior,Bogotá,108,5,52,2,64.0,Corporativo,Siempre,0
+EMP0074,Marketing,Semi-Senior,Bogotá,74,3,54,2,79.0,Personal,Siempre,1
+EMP0075,Operaciones,Senior,Bucaramanga,39,2,25,1,56.0,Personal,A veces,0
+EMP0076,Operaciones,Directivo,Medellín,13,3,42,0,100.0,Personal,Nunca,0
+EMP0077,Operaciones,Junior,Bogotá,31,6,44,1,,Personal,Siempre,1
+EMP0078,Finanzas,Directivo,Cali,71,2,38,1,91.0,Corporativo,A veces,0
+EMP0079,TI,Semi-Senior,Bogotá,63,6,24,3,,Mixto,A veces,0
+EMP0080,Finanzas,Junior,Bucaramanga,56,2,30,3,81.0,Corporativo,Siempre,0
+EMP0081,Marketing,Semi-Senior,Cali,113,3,31,1,51.0,Personal,A veces,1
+EMP0082,Ventas,Directivo,Bogotá,42,2,29,1,16.0,Corporativo,Siempre,0
+EMP0083,TI,Semi-Senior,Medellín,61,2,27,1,63.0,Corporativo,Siempre,0
+EMP0084,Finanzas,Semi-Senior,Barranquilla,42,1,43,4,48.0,Mixto,A veces,0
+EMP0085,RRHH,Semi-Senior,Bucaramanga,56,4,47,3,66.0,Mixto,Siempre,0
+EMP0086,TI,Junior,Medellín,36,4,40,1,75.0,Mixto,Nunca,0
+EMP0087,Operaciones,Junior,Medellín,84,5,27,2,25.0,Corporativo,Siempre,0
+EMP0088,Ventas,Junior,Bogotá,68,5,28,2,75.0,Personal,A veces,0
+EMP0089,Marketing,Junior,Bucaramanga,118,7,34,4,55.0,Corporativo,A veces,0
+EMP0090,Ventas,Junior,Bogotá,7,7,37,4,82.0,Mixto,Siempre,1
+EMP0091,Finanzas,Junior,Bucaramanga,54,7,39,0,50.0,Corporativo,Siempre,1
+EMP0092,Operaciones,Semi-Senior,Medellín,1,1,25,0,45.0,Mixto,A veces,1
+EMP0093,Operaciones,Junior,Medellín,44,5,31,0,55.0,Mixto,Nunca,1
+EMP0094,Ventas,Semi-Senior,Medellín,120,6,21,4,,Personal,Nunca,1
+EMP0095,Operaciones,Senior,Bogotá,45,7,26,4,41.0,Corporativo,A veces,0
+EMP0096,Ventas,Semi-Senior,Bogotá,106,7,35,4,45.0,Corporativo,Nunca,0
+EMP0097,Ventas,Senior,Bogotá,47,3,22,2,30.0,Mixto,A veces,0
+EMP0098,TI,Junior,Bogotá,13,0,22,4,46.0,Corporativo,A veces,1
+EMP0099,Finanzas,Junior,Cali,119,6,46,2,68.0,Mixto,A veces,1
+EMP0100,Finanzas,Junior,Bogotá,22,7,52,0,52.0,Corporativo,A veces,1
+EMP0101,Finanzas,Junior,Bogotá,118,7,47,0,75.0,Corporativo,Nunca,1
+EMP0102,Ventas,Junior,Bucaramanga,21,7,20,0,51.0,Mixto,A veces,0
+EMP0103,RRHH,Junior,Barranquilla,86,0,27,1,26.0,Personal,Nunca,1
+EMP0104,Ventas,Junior,Bucaramanga,92,0,51,1,66.0,Personal,A veces,1
+EMP0105,Marketing,Junior,Bucaramanga,9,1,23,3,41.0,Personal,Siempre,0
+EMP0106,RRHH,Semi-Senior,Bogotá,26,6,49,3,50.0,Corporativo,Siempre,0
+EMP0107,TI,Junior,Bogotá,9,1,25,3,79.0,Mixto,A veces,0
+EMP0108,Operaciones,Semi-Senior,Cali,15,2,38,1,31.0,Corporativo,A veces,1
+EMP0109,RRHH,Semi-Senior,Cali,10,0,51,1,58.0,Mixto,Nunca,1
+EMP0110,Finanzas,Senior,Bogotá,88,3,28,3,54.0,Mixto,Siempre,0
+EMP0111,RRHH,Junior,Barranquilla,42,5,31,3,69.0,Corporativo,Nunca,1
+EMP0112,Finanzas,Senior,Bogotá,72,3,30,4,72.0,Personal,Nunca,1
+EMP0113,Legal,Semi-Senior,Bogotá,24,5,35,3,60.0,Personal,Siempre,0
+EMP0114,Marketing,Junior,Medellín,80,0,20,4,47.0,Corporativo,Nunca,0
+EMP0115,Ventas,Senior,Medellín,49,0,40,2,64.0,Mixto,Nunca,1
+EMP0116,Marketing,Directivo,Medellín,26,0,49,1,81.0,Corporativo,A veces,1
+EMP0117,Marketing,Junior,Bogotá,91,1,32,3,54.0,Corporativo,Nunca,1
+EMP0118,RRHH,Junior,Barranquilla,37,6,53,1,49.0,Corporativo,Nunca,0
+EMP0119,Marketing,Senior,Bogotá,68,5,23,1,62.0,Corporativo,A veces,1
+EMP0120,Ventas,Senior,Bogotá,50,6,47,1,55.0,Personal,Siempre,0
+EMP0121,Marketing,Junior,Barranquilla,24,1,50,2,28.0,Mixto,Nunca,0
+EMP0122,Marketing,Junior,Bucaramanga,19,1,46,0,59.0,Personal,A veces,1
+EMP0123,RRHH,Semi-Senior,Barranquilla,100,4,24,3,28.0,Personal,A veces,0
+EMP0124,Finanzas,Semi-Senior,Barranquilla,60,3,44,0,62.0,Corporativo,Siempre,1
+EMP0125,RRHH,Semi-Senior,Cali,39,3,22,0,39.0,Corporativo,Nunca,1
+EMP0126,TI,Semi-Senior,Medellín,74,2,52,0,55.0,Corporativo,Siempre,0
+EMP0127,Marketing,Semi-Senior,Bogotá,89,7,23,1,62.0,Corporativo,Nunca,1
+EMP0128,Marketing,Senior,Medellín,18,1,44,4,100.0,Personal,Siempre,0
+EMP0129,Finanzas,Junior,Bogotá,19,5,39,1,69.0,Corporativo,Siempre,0
+EMP0130,Ventas,Junior,Bogotá,36,4,53,1,82.0,Corporativo,A veces,1
+EMP0131,TI,Senior,Cali,74,4,45,0,92.0,Corporativo,Siempre,0
+EMP0132,RRHH,Senior,Medellín,97,7,24,1,,Mixto,A veces,1
+EMP0133,Finanzas,Semi-Senior,Bogotá,55,6,54,0,60.0,Mixto,Nunca,0
+EMP0134,TI,Semi-Senior,Bogotá,114,7,47,4,33.0,Personal,Nunca,0
+EMP0135,Legal,Junior,Cali,69,7,48,3,52.0,Mixto,Siempre,0
+EMP0136,TI,Semi-Senior,Bogotá,47,7,28,0,40.0,Mixto,Siempre,0
+EMP0137,Ventas,Semi-Senior,Barranquilla,49,3,25,4,46.0,Personal,Nunca,0
+EMP0138,Operaciones,Junior,Medellín,99,1,38,3,92.0,Corporativo,Nunca,0
+EMP0139,TI,Junior,Medellín,108,2,30,2,57.0,Mixto,A veces,0
+EMP0140,Legal,Semi-Senior,Medellín,98,1,21,0,37.0,Personal,A veces,1
+EMP0141,Legal,Junior,Barranquilla,33,6,28,0,,Personal,Siempre,0
+EMP0142,RRHH,Semi-Senior,Bogotá,119,0,40,2,74.0,Mixto,Nunca,0
+EMP0143,Ventas,Junior,Cali,21,7,43,2,75.0,Corporativo,A veces,0
+EMP0144,RRHH,Semi-Senior,Medellín,81,1,53,0,14.0,Personal,Siempre,0
+EMP0145,RRHH,Junior,Bogotá,22,6,41,2,93.0,Mixto,Siempre,1
+EMP0146,Finanzas,Senior,Barranquilla,48,0,22,1,43.0,Corporativo,Nunca,1
+EMP0147,Ventas,Semi-Senior,Cali,37,0,31,3,70.0,Personal,Siempre,0
+EMP0148,Ventas,Senior,Cali,15,7,47,3,100.0,Corporativo,Siempre,0
+EMP0149,Finanzas,Senior,Barranquilla,35,2,49,3,98.0,Personal,A veces,0
+EMP0150,RRHH,Semi-Senior,Barranquilla,92,5,45,1,35.0,Mixto,Siempre,0
+EMP0151,Marketing,Junior,Cali,71,3,40,2,26.0,Corporativo,Siempre,1
+EMP0152,RRHH,Semi-Senior,Barranquilla,32,1,47,4,83.0,Personal,Nunca,1
+EMP0153,Finanzas,Semi-Senior,Cali,11,0,45,2,57.0,Corporativo,Nunca,1
+EMP0154,Ventas,Senior,Cali,10,1,52,0,44.0,Personal,Nunca,0
+EMP0155,Legal,Semi-Senior,Medellín,73,5,40,3,67.0,Corporativo,Nunca,0
+EMP0156,RRHH,Junior,Cali,78,3,54,2,51.0,Mixto,A veces,1
+EMP0157,Operaciones,Junior,Bogotá,77,5,53,4,69.0,Corporativo,Nunca,1
+EMP0158,Operaciones,Semi-Senior,Barranquilla,57,3,37,0,56.0,Personal,A veces,1
+EMP0159,RRHH,Semi-Senior,Barranquilla,25,4,30,1,69.0,Corporativo,A veces,0
+EMP0160,Operaciones,Semi-Senior,Bogotá,2,3,42,1,37.0,Mixto,Nunca,1
+EMP0161,TI,Semi-Senior,Barranquilla,64,7,41,4,83.0,Mixto,Siempre,0
+EMP0162,Ventas,Directivo,Bogotá,35,2,36,0,68.0,Mixto,A veces,0
+EMP0163,Ventas,Semi-Senior,Bogotá,7,5,24,3,67.0,Mixto,A veces,0
+EMP0164,Ventas,Junior,Cali,85,0,30,2,32.0,Mixto,Siempre,1
+EMP0165,Finanzas,Junior,Bogotá,18,7,49,0,,Corporativo,Siempre,0
+EMP0166,Marketing,Junior,Barranquilla,67,4,34,1,54.0,Corporativo,Nunca,1
+EMP0167,TI,Junior,Barranquilla,42,2,46,4,69.0,Corporativo,Nunca,0
+EMP0168,RRHH,Junior,Medellín,118,1,54,4,48.0,Mixto,A veces,0
+EMP0169,Finanzas,Junior,Bogotá,39,7,52,2,60.0,Mixto,Siempre,0
+EMP0170,Ventas,Junior,Bogotá,41,5,39,4,60.0,Corporativo,Siempre,1
+EMP0171,Operaciones,Junior,Medellín,113,6,35,4,0.0,Mixto,Nunca,1
+EMP0172,Finanzas,Senior,Bucaramanga,75,6,53,0,66.0,Personal,A veces,1
+EMP0173,Ventas,Junior,Medellín,103,0,21,3,94.0,Personal,Siempre,1
+EMP0174,RRHH,Semi-Senior,Bogotá,24,3,54,2,65.0,Corporativo,A veces,0
+EMP0175,Operaciones,Semi-Senior,Medellín,60,0,47,0,35.0,Corporativo,Siempre,1
+EMP0176,Finanzas,Directivo,Medellín,46,6,25,3,67.0,Personal,A veces,0
+EMP0177,Operaciones,Junior,Cali,19,1,28,0,76.0,Personal,Nunca,1
+EMP0178,TI,Semi-Senior,Bogotá,68,4,39,0,65.0,Corporativo,A veces,1
+EMP0179,Legal,Directivo,Cali,90,4,20,4,,Personal,A veces,0
+EMP0180,Finanzas,Senior,Medellín,102,5,27,3,50.0,Mixto,A veces,0
+EMP0181,TI,Senior,Bucaramanga,42,4,42,2,50.0,Mixto,A veces,0
+EMP0182,Finanzas,Junior,Bogotá,32,5,22,2,68.0,Mixto,A veces,0
+EMP0183,Legal,Junior,Medellín,39,7,23,3,,Corporativo,Siempre,0
+EMP0184,Marketing,Senior,Bucaramanga,109,5,44,4,47.0,Corporativo,A veces,0
+EMP0185,RRHH,Directivo,Bogotá,110,7,34,1,86.0,Personal,Siempre,0
+EMP0186,Operaciones,Semi-Senior,Bucaramanga,36,5,40,0,87.0,Corporativo,Nunca,0
+EMP0187,Marketing,Semi-Senior,Cali,104,6,54,4,25.0,Corporativo,A veces,0
+EMP0188,Ventas,Junior,Bogotá,101,6,33,3,32.0,Corporativo,Nunca,1
+EMP0189,Ventas,Senior,Bogotá,97,3,31,0,49.0,Corporativo,Siempre,1
+EMP0190,RRHH,Junior,Cali,36,7,36,2,72.0,Corporativo,Nunca,1
+EMP0191,Finanzas,Semi-Senior,Bogotá,3,2,28,1,18.0,Corporativo,A veces,1
+EMP0192,Marketing,Semi-Senior,Medellín,73,7,54,2,53.0,Corporativo,Nunca,0
+EMP0193,Marketing,Semi-Senior,Bogotá,8,5,32,3,45.0,Corporativo,Siempre,0
+EMP0194,Ventas,Junior,Medellín,97,5,34,0,81.0,Personal,A veces,1
+EMP0195,TI,Junior,Bogotá,70,2,37,3,21.0,Personal,Nunca,0
+EMP0196,TI,Semi-Senior,Barranquilla,41,0,52,0,56.0,Personal,Siempre,0
+EMP0197,Operaciones,Junior,Bucaramanga,103,5,25,4,47.0,Corporativo,Siempre,1
+EMP0198,Marketing,Semi-Senior,Bucaramanga,68,3,46,1,84.0,Corporativo,A veces,0
+EMP0199,Marketing,Junior,Cali,13,4,42,4,66.0,Personal,A veces,0
+EMP0200,Operaciones,Semi-Senior,Bogotá,49,4,46,4,43.0,Personal,Siempre,0
+EMP0201,Operaciones,Semi-Senior,Cali,60,1,53,3,72.0,Corporativo,Siempre,0
+EMP0202,Finanzas,Junior,Bogotá,2,1,33,1,47.0,Corporativo,Siempre,1
+EMP0203,Finanzas,Semi-Senior,Bogotá,60,4,27,0,74.0,Mixto,Nunca,1
+EMP0204,Marketing,Junior,Bogotá,5,4,54,0,50.0,Corporativo,A veces,0
+EMP0205,Ventas,Junior,Medellín,44,6,38,2,76.0,Corporativo,Nunca,0
+EMP0206,Finanzas,Directivo,Cali,27,3,49,0,63.0,Personal,Nunca,1
+EMP0207,Finanzas,Semi-Senior,Cali,32,2,33,3,100.0,Corporativo,A veces,0
+EMP0208,Operaciones,Senior,Medellín,21,1,39,4,53.0,Corporativo,Siempre,1
+EMP0209,Finanzas,Junior,Bogotá,8,6,44,4,,Corporativo,Siempre,0
+EMP0210,Finanzas,Senior,Bucaramanga,102,6,43,4,45.0,Mixto,Siempre,1
+EMP0211,Ventas,Senior,Medellín,72,2,33,1,55.0,Corporativo,Nunca,0
+EMP0212,Operaciones,Semi-Senior,Medellín,50,6,45,0,0.0,Corporativo,A veces,0
+EMP0213,Operaciones,Semi-Senior,Bogotá,67,7,42,3,64.0,Corporativo,Siempre,0
+EMP0214,RRHH,Semi-Senior,Cali,118,3,41,1,81.0,Mixto,A veces,0
+EMP0215,Operaciones,Semi-Senior,Cali,44,4,38,2,62.0,Corporativo,A veces,0
+EMP0216,RRHH,Directivo,Bogotá,58,5,22,3,28.0,Mixto,A veces,0
+EMP0217,TI,Senior,Bogotá,3,2,38,3,38.0,Corporativo,Siempre,0
+EMP0218,Operaciones,Directivo,Cali,86,4,28,3,6.0,Mixto,Nunca,0
+EMP0219,Operaciones,Junior,Cali,70,4,47,4,74.0,Mixto,A veces,0
+EMP0220,Marketing,Senior,Bogotá,2,0,39,3,34.0,Corporativo,Siempre,0
+EMP0221,Operaciones,Directivo,Bucaramanga,87,7,26,0,54.0,Corporativo,Nunca,0
+EMP0222,Ventas,Junior,Bogotá,44,2,33,3,51.0,Corporativo,Siempre,1
+EMP0223,Finanzas,Junior,Medellín,2,6,28,4,84.0,Corporativo,Nunca,0
+EMP0224,TI,Senior,Bucaramanga,102,5,38,3,56.0,Personal,Nunca,0
+EMP0225,RRHH,Semi-Senior,Medellín,81,2,33,2,71.0,Corporativo,A veces,1
+EMP0226,RRHH,Senior,Medellín,35,6,36,2,,Corporativo,Nunca,1
+EMP0227,Legal,Junior,Bogotá,98,4,49,4,82.0,Corporativo,Siempre,1
+EMP0228,TI,Senior,Bogotá,87,5,28,0,50.0,Mixto,Nunca,0
+EMP0229,Marketing,Junior,Bucaramanga,30,6,52,0,92.0,Corporativo,A veces,1
+EMP0230,Ventas,Junior,Medellín,116,3,44,1,15.0,Corporativo,A veces,0
+EMP0231,Marketing,Junior,Barranquilla,8,6,33,4,72.0,Corporativo,Nunca,0
+EMP0232,Ventas,Senior,Bogotá,22,0,30,3,37.0,Mixto,Nunca,1
+EMP0233,Ventas,Senior,Bogotá,44,7,54,4,45.0,Personal,Nunca,0
+EMP0234,Ventas,Semi-Senior,Bogotá,58,4,33,1,66.0,Corporativo,Siempre,0
+EMP0235,RRHH,Semi-Senior,Cali,36,6,49,4,66.0,Corporativo,Nunca,0
+EMP0236,Operaciones,Senior,Bogotá,69,7,23,4,67.0,Corporativo,A veces,0
+EMP0237,RRHH,Semi-Senior,Barranquilla,77,1,23,1,27.0,Corporativo,Nunca,0
+EMP0238,Finanzas,Senior,Medellín,93,1,47,0,,Mixto,A veces,0
+EMP0239,Operaciones,Semi-Senior,Bucaramanga,31,7,27,3,36.0,Mixto,Siempre,0
+EMP0240,Finanzas,Semi-Senior,Bogotá,47,7,21,1,39.0,Corporativo,A veces,0
+EMP0241,Legal,Semi-Senior,Barranquilla,55,0,41,2,67.0,Mixto,A veces,0
+EMP0242,Legal,Semi-Senior,Cali,80,3,35,0,49.0,Corporativo,Nunca,1
+EMP0243,Legal,Senior,Cali,106,4,48,2,61.0,Personal,Siempre,0
+EMP0244,TI,Semi-Senior,Barranquilla,62,2,49,0,11.0,Mixto,A veces,0
+EMP0245,Finanzas,Junior,Cali,30,0,31,3,60.0,Corporativo,Siempre,0
+EMP0246,Legal,Senior,Medellín,55,3,54,3,59.0,Mixto,Nunca,1
+EMP0247,TI,Semi-Senior,Bogotá,16,7,30,4,44.0,Corporativo,A veces,0
+EMP0248,Legal,Semi-Senior,Bogotá,12,2,40,2,13.0,Corporativo,Siempre,0
+EMP0249,Legal,Directivo,Bucaramanga,17,7,40,0,50.0,Corporativo,Siempre,0
+EMP0250,Marketing,Semi-Senior,Medellín,16,7,24,3,54.0,Corporativo,Siempre,0
+EMP0251,RRHH,Junior,Cali,12,1,39,1,,Personal,A veces,1
+EMP0252,TI,Directivo,Medellín,8,1,22,3,18.0,Mixto,Siempre,0
+EMP0253,Marketing,Semi-Senior,Bogotá,84,2,52,1,86.0,Personal,Siempre,1
+EMP0254,RRHH,Semi-Senior,Bogotá,3,0,28,0,42.0,Mixto,Nunca,1
+EMP0255,Finanzas,Junior,Cali,16,1,28,3,50.0,Mixto,Nunca,0
+EMP0256,Ventas,Senior,Medellín,30,4,23,3,6.0,Corporativo,A veces,1
+EMP0257,Legal,Semi-Senior,Bogotá,109,7,54,0,86.0,Corporativo,Nunca,1
+EMP0258,Operaciones,Semi-Senior,Medellín,23,5,36,3,45.0,Corporativo,Siempre,1
+EMP0259,Ventas,Senior,Bogotá,92,6,53,1,56.0,Personal,A veces,1
+EMP0260,Finanzas,Senior,Medellín,115,2,43,3,77.0,Mixto,A veces,1
+EMP0261,Ventas,Junior,Bogotá,104,2,51,2,41.0,Corporativo,A veces,0
+EMP0262,Legal,Semi-Senior,Cali,118,1,20,4,74.0,Personal,A veces,1
+EMP0263,Finanzas,Junior,Bogotá,5,0,27,1,13.0,Personal,A veces,1
+EMP0264,Ventas,Senior,Medellín,84,7,42,2,66.0,Personal,A veces,0
+EMP0265,Marketing,Junior,Bogotá,104,4,31,0,86.0,Corporativo,A veces,1
+EMP0266,Operaciones,Semi-Senior,Bogotá,120,0,31,1,43.0,Corporativo,Siempre,0
+EMP0267,Operaciones,Senior,Bogotá,108,3,34,4,77.0,Corporativo,Siempre,1
+EMP0268,Operaciones,Senior,Medellín,65,3,38,4,91.0,Corporativo,Siempre,0
+EMP0269,TI,Semi-Senior,Medellín,30,5,45,0,49.0,Corporativo,Siempre,1
+EMP0270,RRHH,Senior,Bogotá,21,1,48,0,48.0,Personal,A veces,1
+EMP0271,Marketing,Junior,Cali,84,1,41,1,37.0,Corporativo,Siempre,1
+EMP0272,Marketing,Senior,Barranquilla,70,1,40,3,,Mixto,Nunca,0
+EMP0273,Marketing,Junior,Cali,22,5,39,0,38.0,Corporativo,Siempre,1
+EMP0274,Legal,Semi-Senior,Bogotá,82,3,48,3,37.0,Personal,Siempre,0
+EMP0275,Ventas,Senior,Medellín,72,0,23,2,78.0,Corporativo,A veces,1
+EMP0276,Ventas,Junior,Bogotá,103,5,26,4,39.0,Personal,Siempre,0
+EMP0277,Marketing,Junior,Bogotá,32,5,47,3,60.0,Mixto,A veces,1
+EMP0278,Operaciones,Senior,Bucaramanga,33,0,47,4,55.0,Corporativo,A veces,1
+EMP0279,Operaciones,Senior,Bogotá,117,1,23,3,84.0,Corporativo,Siempre,1
+EMP0280,Marketing,Semi-Senior,Medellín,16,4,41,2,44.0,Mixto,Siempre,1
+EMP0281,Marketing,Senior,Medellín,76,0,31,0,62.0,Corporativo,A veces,0
+EMP0282,TI,Semi-Senior,Cali,38,3,22,2,70.0,Corporativo,Siempre,0
+EMP0283,TI,Junior,Medellín,116,2,41,0,84.0,Corporativo,Siempre,1
+EMP0284,Finanzas,Semi-Senior,Bogotá,98,7,21,0,44.0,Corporativo,Siempre,0
+EMP0285,Ventas,Junior,Bogotá,14,2,43,4,,Personal,Siempre,0
+EMP0286,Finanzas,Directivo,Medellín,36,6,53,2,33.0,Corporativo,A veces,0
+EMP0287,Ventas,Semi-Senior,Bogotá,97,6,46,3,99.0,Mixto,A veces,0
+EMP0288,Ventas,Semi-Senior,Bogotá,23,5,20,2,82.0,Mixto,A veces,0
+EMP0289,RRHH,Semi-Senior,Bogotá,114,7,27,4,54.0,Personal,Siempre,0
+EMP0290,Ventas,Directivo,Bogotá,109,2,42,0,93.0,Personal,Siempre,0
+EMP0291,Finanzas,Junior,Bogotá,66,4,25,4,52.0,Mixto,Nunca,1
+EMP0292,Finanzas,Semi-Senior,Bogotá,105,1,41,1,69.0,Corporativo,A veces,1
+EMP0293,Marketing,Semi-Senior,Medellín,85,3,44,1,55.0,Mixto,Nunca,1
+EMP0294,TI,Semi-Senior,Cali,2,6,37,3,62.0,Mixto,A veces,0
+EMP0295,Finanzas,Junior,Barranquilla,91,4,36,4,60.0,Personal,A veces,0
+EMP0296,Ventas,Senior,Bogotá,73,3,31,3,46.0,Personal,A veces,1
+EMP0297,Operaciones,Directivo,Bogotá,65,3,25,3,76.0,Corporativo,Siempre,0
+EMP0298,RRHH,Semi-Senior,Bogotá,75,1,45,1,69.0,Corporativo,A veces,1
+EMP0299,Ventas,Senior,Medellín,67,7,46,3,75.0,Mixto,A veces,0
+EMP0300,Finanzas,Directivo,Cali,52,5,27,1,61.0,Corporativo,Siempre,0
+EMP0301,Finanzas,Senior,Bogotá,62,2,38,0,36.0,Mixto,Siempre,0
+EMP0302,Ventas,Junior,Bucaramanga,23,1,20,4,89.0,Corporativo,Nunca,1
+EMP0303,Ventas,Semi-Senior,Bogotá,26,4,48,3,49.0,Corporativo,Nunca,0
+EMP0304,Ventas,Semi-Senior,Medellín,68,5,54,1,62.0,Corporativo,A veces,1
+EMP0305,Operaciones,Semi-Senior,Cali,82,4,33,2,67.0,Corporativo,Siempre,1
+EMP0306,Legal,Senior,Barranquilla,55,5,54,3,62.0,Corporativo,Siempre,0
+EMP0307,Ventas,Directivo,Cali,6,7,39,0,73.0,Corporativo,A veces,0
+EMP0308,TI,Directivo,Barranquilla,35,6,32,0,76.0,Mixto,Siempre,0
+EMP0309,Marketing,Semi-Senior,Bogotá,22,4,27,2,50.0,Personal,Nunca,1
+EMP0310,RRHH,Junior,Barranquilla,43,1,39,1,87.0,Corporativo,Siempre,0
+EMP0311,TI,Directivo,Bogotá,15,5,52,3,,Personal,A veces,0
+EMP0312,Finanzas,Senior,Barranquilla,86,5,45,1,61.0,Mixto,A veces,0
+EMP0313,Finanzas,Junior,Medellín,60,3,40,0,47.0,Personal,Nunca,1
+EMP0314,Legal,Directivo,Barranquilla,101,3,28,1,41.0,Corporativo,A veces,0
+EMP0315,Marketing,Senior,Medellín,116,0,43,0,75.0,Mixto,A veces,0
+EMP0316,Operaciones,Semi-Senior,Medellín,106,4,36,1,100.0,Mixto,Nunca,1
+EMP0317,TI,Semi-Senior,Medellín,12,3,43,2,47.0,Corporativo,Siempre,0
+EMP0318,Finanzas,Semi-Senior,Cali,111,0,40,4,79.0,Corporativo,Nunca,0
+EMP0319,Finanzas,Junior,Bogotá,49,6,32,2,48.0,Personal,Siempre,0
+EMP0320,RRHH,Semi-Senior,Bogotá,42,6,30,2,54.0,Corporativo,Nunca,0
+EMP0321,Ventas,Senior,Bogotá,38,3,38,4,90.0,Mixto,A veces,0
+EMP0322,Operaciones,Junior,Bogotá,82,4,30,4,33.0,Corporativo,Siempre,0
+EMP0323,Operaciones,Semi-Senior,Barranquilla,45,5,32,3,,Mixto,Nunca,0
+EMP0324,RRHH,Semi-Senior,Bogotá,35,2,20,3,53.0,Personal,Siempre,1
+EMP0325,Legal,Semi-Senior,Bucaramanga,30,7,38,2,68.0,Corporativo,Siempre,0
+EMP0326,Operaciones,Directivo,Bogotá,88,4,31,2,64.0,Corporativo,A veces,0
+EMP0327,Ventas,Semi-Senior,Bogotá,106,7,27,0,,Personal,A veces,0
+EMP0328,Ventas,Semi-Senior,Cali,30,1,27,0,55.0,Mixto,A veces,1
+EMP0329,TI,Senior,Cali,78,6,31,3,70.0,Mixto,Siempre,0
+EMP0330,RRHH,Semi-Senior,Medellín,6,3,52,3,0.0,Corporativo,Siempre,0
+EMP0331,TI,Junior,Medellín,67,3,45,0,39.0,Corporativo,Siempre,0
+EMP0332,Operaciones,Semi-Senior,Cali,80,7,47,0,53.0,Corporativo,Siempre,0
+EMP0333,Finanzas,Junior,Bogotá,7,5,24,1,69.0,Personal,A veces,0
+EMP0334,Finanzas,Junior,Bucaramanga,52,7,27,1,84.0,Corporativo,Nunca,0
+EMP0335,Finanzas,Semi-Senior,Bucaramanga,14,1,44,0,,Corporativo,Nunca,1
+EMP0336,Finanzas,Semi-Senior,Cali,73,5,46,1,84.0,Personal,Nunca,1
+EMP0337,Marketing,Directivo,Bogotá,15,1,42,4,45.0,Mixto,Siempre,0
+EMP0338,Operaciones,Semi-Senior,Cali,21,2,49,3,52.0,Corporativo,A veces,0
+EMP0339,Ventas,Semi-Senior,Bogotá,35,6,42,3,66.0,Corporativo,Siempre,0
+EMP0340,Finanzas,Semi-Senior,Bogotá,66,3,39,0,50.0,Personal,Siempre,1
+EMP0341,Ventas,Junior,Bogotá,91,3,37,2,77.0,Personal,A veces,1
+EMP0342,Ventas,Senior,Medellín,2,2,37,0,46.0,Corporativo,Siempre,1
+EMP0343,Finanzas,Junior,Barranquilla,35,0,21,1,47.0,Mixto,Siempre,1
+EMP0344,TI,Directivo,Cali,82,6,23,2,76.0,Mixto,Nunca,0
+EMP0345,TI,Junior,Cali,78,5,49,1,39.0,Corporativo,A veces,1
+EMP0346,Ventas,Semi-Senior,Medellín,20,2,52,4,59.0,Corporativo,A veces,0
+EMP0347,Ventas,Junior,Bogotá,82,5,37,1,21.0,Corporativo,Siempre,1
+EMP0348,Finanzas,Directivo,Bogotá,10,7,38,4,91.0,Mixto,Siempre,0
+EMP0349,TI,Semi-Senior,Bucaramanga,25,4,47,4,,Corporativo,Nunca,0
+EMP0350,Ventas,Semi-Senior,Bogotá,66,3,39,1,100.0,Personal,Siempre,1
+EMP0351,Ventas,Junior,Barranquilla,25,5,52,1,81.0,Personal,A veces,1
+EMP0352,Marketing,Senior,Medellín,54,1,31,4,32.0,Corporativo,Siempre,1
+EMP0353,Operaciones,Junior,Medellín,33,5,34,2,68.0,Personal,A veces,0
+EMP0354,Finanzas,Senior,Cali,36,4,21,4,36.0,Mixto,Siempre,0
+EMP0355,Finanzas,Junior,Medellín,95,6,48,3,86.0,Corporativo,Nunca,0
+EMP0356,Operaciones,Junior,Barranquilla,14,3,29,4,32.0,Corporativo,Nunca,1
+EMP0357,Finanzas,Junior,Barranquilla,65,7,21,2,32.0,Corporativo,Nunca,1
+EMP0358,Ventas,Semi-Senior,Medellín,110,2,30,3,22.0,Mixto,Siempre,0
+EMP0359,Legal,Semi-Senior,Bogotá,80,7,32,0,,Mixto,Nunca,0
+EMP0360,Ventas,Junior,Medellín,54,4,29,0,41.0,Corporativo,A veces,1
+EMP0361,TI,Senior,Barranquilla,110,3,33,2,29.0,Mixto,A veces,0
+EMP0362,Operaciones,Semi-Senior,Bogotá,52,5,37,4,94.0,Corporativo,A veces,0
+EMP0363,Ventas,Semi-Senior,Medellín,3,6,28,1,65.0,Corporativo,Siempre,0
+EMP0364,Ventas,Semi-Senior,Medellín,99,0,47,2,63.0,Corporativo,Siempre,1
+EMP0365,Legal,Semi-Senior,Cali,41,6,22,3,86.0,Corporativo,A veces,0
+EMP0366,TI,Semi-Senior,Bogotá,6,0,39,3,60.0,Corporativo,Siempre,0
+EMP0367,Legal,Junior,Cali,25,1,25,0,40.0,Personal,A veces,1
+EMP0368,Marketing,Junior,Barranquilla,13,6,46,3,20.0,Corporativo,A veces,0
+EMP0369,RRHH,Senior,Bogotá,117,3,21,2,38.0,Mixto,Nunca,0
+EMP0370,Finanzas,Directivo,Bogotá,98,0,48,3,85.0,Corporativo,Nunca,0
+EMP0371,Finanzas,Semi-Senior,Bucaramanga,8,2,22,2,29.0,Corporativo,Nunca,1
+EMP0372,Finanzas,Junior,Bogotá,21,3,35,1,62.0,Corporativo,Siempre,1
+EMP0373,Finanzas,Semi-Senior,Barranquilla,98,2,49,0,75.0,Personal,Siempre,0
+EMP0374,Operaciones,Semi-Senior,Medellín,68,6,21,3,60.0,Corporativo,A veces,0
+EMP0375,Finanzas,Junior,Bogotá,25,2,36,2,62.0,Corporativo,Siempre,1
+EMP0376,RRHH,Junior,Barranquilla,79,0,31,4,68.0,Mixto,Siempre,0
+EMP0377,Marketing,Senior,Medellín,68,3,54,0,62.0,Corporativo,A veces,0
+EMP0378,Finanzas,Senior,Medellín,45,5,20,1,87.0,Corporativo,A veces,0
+EMP0379,Marketing,Junior,Bogotá,60,4,34,2,34.0,Mixto,Nunca,0
+EMP0380,RRHH,Junior,Medellín,12,0,45,1,59.0,Corporativo,Siempre,0
+EMP0381,Finanzas,Junior,Bogotá,32,0,40,1,18.0,Corporativo,Siempre,1
+EMP0382,Operaciones,Senior,Bogotá,96,5,50,3,,Corporativo,Siempre,1
+EMP0383,Ventas,Junior,Bucaramanga,92,3,44,3,,Corporativo,Nunca,0
+EMP0384,Marketing,Junior,Bogotá,13,3,42,2,65.0,Corporativo,Nunca,1
+EMP0385,Operaciones,Senior,Cali,31,7,43,4,87.0,Corporativo,Nunca,0
+EMP0386,Marketing,Junior,Bogotá,78,6,47,2,100.0,Corporativo,Nunca,0
+EMP0387,RRHH,Senior,Cali,20,2,40,4,81.0,Corporativo,A veces,0
+EMP0388,Finanzas,Junior,Bogotá,18,6,37,1,69.0,Mixto,A veces,0
+EMP0389,Operaciones,Junior,Bucaramanga,93,5,54,0,58.0,Corporativo,Siempre,1
+EMP0390,Marketing,Junior,Medellín,60,6,28,2,24.0,Corporativo,A veces,1
+EMP0391,Legal,Senior,Bogotá,63,5,49,2,52.0,Mixto,A veces,0
+EMP0392,TI,Senior,Bogotá,6,3,53,4,80.0,Personal,A veces,0
+EMP0393,TI,Senior,Bogotá,32,2,51,1,72.0,Corporativo,Nunca,0
+EMP0394,Operaciones,Semi-Senior,Medellín,93,6,22,1,29.0,Mixto,Nunca,0
+EMP0395,TI,Senior,Bogotá,43,0,22,4,67.0,Corporativo,Nunca,0
+EMP0396,Legal,Junior,Barranquilla,2,1,47,1,65.0,Corporativo,Nunca,1
+EMP0397,Marketing,Junior,Medellín,60,7,34,3,61.0,Mixto,A veces,1
+EMP0398,TI,Senior,Bogotá,23,4,42,0,54.0,Corporativo,Siempre,0
+EMP0399,Operaciones,Junior,Medellín,83,0,30,2,68.0,Corporativo,Siempre,1
+EMP0400,Operaciones,Junior,Cali,31,3,51,0,68.0,Corporativo,A veces,0
+EMP0401,Finanzas,Junior,Bogotá,115,4,52,2,42.0,Corporativo,A veces,1
+EMP0402,Marketing,Junior,Bogotá,5,1,43,3,64.0,Corporativo,Siempre,0
+EMP0403,Ventas,Junior,Bogotá,83,1,53,1,51.0,Mixto,Nunca,1
+EMP0404,Marketing,Semi-Senior,Cali,34,2,47,4,25.0,Corporativo,Siempre,0
+EMP0405,TI,Semi-Senior,Cali,10,4,26,3,,Mixto,Siempre,0
+EMP0406,Marketing,Senior,Medellín,89,2,23,0,23.0,Personal,A veces,1
+EMP0407,TI,Senior,Barranquilla,2,0,20,4,74.0,Mixto,Siempre,0
+EMP0408,Finanzas,Semi-Senior,Barranquilla,11,5,20,1,62.0,Personal,Siempre,1
+EMP0409,Marketing,Junior,Medellín,50,5,39,3,47.0,Personal,Siempre,1
+EMP0410,Finanzas,Semi-Senior,Barranquilla,31,5,38,4,83.0,Corporativo,Nunca,0
+EMP0411,RRHH,Semi-Senior,Bogotá,56,4,48,3,56.0,Corporativo,A veces,1
+EMP0412,Legal,Junior,Bogotá,79,5,29,3,26.0,Corporativo,A veces,0
+EMP0413,Legal,Semi-Senior,Bogotá,73,0,37,1,46.0,Mixto,A veces,0
+EMP0414,Ventas,Semi-Senior,Bogotá,87,2,47,2,87.0,Mixto,Siempre,1
+EMP0415,Ventas,Semi-Senior,Medellín,83,4,54,4,41.0,Corporativo,Nunca,1
+EMP0416,Ventas,Semi-Senior,Bucaramanga,9,2,50,1,60.0,Corporativo,Siempre,1
+EMP0417,RRHH,Junior,Bogotá,99,4,46,3,,Corporativo,Nunca,0
+EMP0418,TI,Directivo,Bogotá,21,2,30,1,66.0,Personal,A veces,0
+EMP0419,Operaciones,Senior,Medellín,73,1,24,2,100.0,Corporativo,Nunca,0
+EMP0420,Operaciones,Junior,Bucaramanga,28,2,27,4,31.0,Mixto,Siempre,1
+EMP0421,Marketing,Senior,Bogotá,62,5,53,2,33.0,Mixto,A veces,0
+EMP0422,Operaciones,Semi-Senior,Medellín,110,1,31,0,31.0,Corporativo,Siempre,1
+EMP0423,Finanzas,Senior,Bogotá,115,2,20,4,49.0,Corporativo,Siempre,0
+EMP0424,Ventas,Senior,Bogotá,7,4,50,2,,Corporativo,A veces,0
+EMP0425,Finanzas,Semi-Senior,Bucaramanga,80,4,23,3,34.0,Corporativo,Siempre,1
+EMP0426,Ventas,Junior,Bucaramanga,16,7,24,4,77.0,Corporativo,A veces,0
+EMP0427,Ventas,Junior,Bogotá,97,4,49,4,55.0,Corporativo,Siempre,0
+EMP0428,Marketing,Semi-Senior,Bucaramanga,4,3,43,1,32.0,Mixto,Siempre,0
+EMP0429,TI,Semi-Senior,Medellín,4,0,22,3,19.0,Corporativo,Nunca,1
+EMP0430,Finanzas,Junior,Barranquilla,103,4,30,0,24.0,Corporativo,A veces,1
+EMP0431,Finanzas,Junior,Medellín,40,1,23,2,41.0,Mixto,A veces,1
+EMP0432,Operaciones,Senior,Medellín,17,7,45,1,51.0,Mixto,A veces,0
+EMP0433,Ventas,Directivo,Medellín,101,4,46,2,81.0,Corporativo,Nunca,0
+EMP0434,Finanzas,Semi-Senior,Cali,103,3,46,0,70.0,Personal,Siempre,1
+EMP0435,Finanzas,Junior,Bogotá,52,5,25,0,38.0,Corporativo,A veces,1
+EMP0436,Operaciones,Junior,Bogotá,93,1,34,4,,Mixto,Nunca,0
+EMP0437,Finanzas,Junior,Bogotá,52,3,49,0,88.0,Personal,A veces,1
+EMP0438,Marketing,Directivo,Cali,36,5,54,2,92.0,Personal,A veces,1
+EMP0439,Operaciones,Junior,Bogotá,38,6,42,3,48.0,Corporativo,A veces,0
+EMP0440,Finanzas,Semi-Senior,Cali,103,6,25,3,74.0,Mixto,A veces,0
+EMP0441,Finanzas,Junior,Bucaramanga,50,1,23,4,82.0,Corporativo,A veces,1
+EMP0442,Legal,Semi-Senior,Bogotá,63,2,37,2,24.0,Corporativo,Siempre,0
+EMP0443,TI,Senior,Cali,101,0,28,2,44.0,Corporativo,Siempre,0
+EMP0444,TI,Senior,Medellín,116,7,48,0,99.0,Corporativo,Nunca,0
+EMP0445,Marketing,Junior,Barranquilla,63,0,32,2,48.0,Corporativo,Siempre,0
+EMP0446,Legal,Junior,Bogotá,62,3,36,1,0.0,Mixto,A veces,1
+EMP0447,Legal,Junior,Cali,99,5,51,0,52.0,Mixto,A veces,1
+EMP0448,Operaciones,Directivo,Barranquilla,7,0,41,1,77.0,Corporativo,A veces,0
+EMP0449,TI,Senior,Bucaramanga,27,5,23,4,55.0,Corporativo,Siempre,0
+EMP0450,Finanzas,Semi-Senior,Cali,92,5,24,3,69.0,Corporativo,Siempre,0
+EMP0451,Operaciones,Semi-Senior,Medellín,86,3,32,4,73.0,Corporativo,Nunca,0
+EMP0452,Ventas,Senior,Medellín,14,3,53,3,47.0,Corporativo,Nunca,0
+EMP0453,TI,Junior,Barranquilla,71,3,41,4,44.0,Mixto,A veces,0
+EMP0454,Marketing,Directivo,Medellín,101,0,42,2,58.0,Corporativo,A veces,0
+EMP0455,Finanzas,Semi-Senior,Bogotá,86,6,22,1,58.0,Corporativo,A veces,1
+EMP0456,Ventas,Semi-Senior,Bucaramanga,5,3,53,3,56.0,Corporativo,A veces,0
+EMP0457,Finanzas,Semi-Senior,Cali,55,7,51,0,56.0,Mixto,A veces,1
+EMP0458,Ventas,Junior,Cali,2,0,40,1,40.0,Personal,Siempre,1
+EMP0459,Finanzas,Junior,Bogotá,62,3,40,0,70.0,Mixto,A veces,0
+EMP0460,Finanzas,Senior,Cali,91,4,30,1,66.0,Mixto,Nunca,0
+EMP0461,Finanzas,Junior,Bogotá,21,5,23,1,28.0,Corporativo,Nunca,0
+EMP0462,Operaciones,Semi-Senior,Cali,118,7,20,4,47.0,Corporativo,Siempre,0
+EMP0463,Operaciones,Junior,Bogotá,102,3,47,3,56.0,Personal,A veces,1
+EMP0464,Ventas,Semi-Senior,Cali,79,1,43,3,44.0,Corporativo,A veces,1
+EMP0465,Legal,Junior,Bucaramanga,21,5,54,1,67.0,Personal,A veces,1
+EMP0466,TI,Semi-Senior,Bogotá,10,5,32,2,53.0,Corporativo,Siempre,1
+EMP0467,RRHH,Senior,Bucaramanga,87,3,53,2,58.0,Corporativo,A veces,1
+EMP0468,Marketing,Junior,Medellín,58,6,30,0,46.0,Corporativo,A veces,0
+EMP0469,RRHH,Semi-Senior,Barranquilla,120,2,36,0,15.0,Personal,Siempre,0
+EMP0470,Legal,Semi-Senior,Cali,39,6,54,4,13.0,Mixto,A veces,0
+EMP0471,Finanzas,Senior,Medellín,5,3,37,1,66.0,Corporativo,A veces,0
+EMP0472,Legal,Directivo,Cali,65,5,41,0,60.0,Corporativo,A veces,0
+EMP0473,Finanzas,Senior,Barranquilla,13,7,43,0,63.0,Corporativo,Nunca,0
+EMP0474,Marketing,Junior,Medellín,85,1,38,1,57.0,Corporativo,Siempre,0
+EMP0475,Ventas,Junior,Bogotá,90,7,40,4,59.0,Corporativo,Siempre,0
+EMP0476,Legal,Junior,Cali,114,7,27,0,74.0,Corporativo,A veces,0
+EMP0477,Finanzas,Semi-Senior,Barranquilla,109,5,47,4,63.0,Corporativo,Siempre,1
+EMP0478,Ventas,Junior,Cali,85,6,24,3,75.0,Corporativo,Siempre,1
+EMP0479,Legal,Semi-Senior,Cali,53,1,36,4,58.0,Corporativo,Siempre,0
+EMP0480,Ventas,Semi-Senior,Medellín,82,0,38,2,48.0,Corporativo,Siempre,0
+EMP0481,Ventas,Semi-Senior,Barranquilla,101,4,46,2,58.0,Corporativo,Nunca,0
+EMP0482,Operaciones,Senior,Bogotá,45,5,53,4,38.0,Corporativo,Siempre,0
+EMP0483,Ventas,Junior,Medellín,32,3,30,2,47.0,Corporativo,A veces,0
+EMP0484,Ventas,Junior,Bogotá,36,0,31,3,58.0,Personal,Siempre,0
+EMP0485,Ventas,Senior,Bogotá,81,4,40,1,58.0,Corporativo,A veces,0
+EMP0486,Marketing,Semi-Senior,Bogotá,99,3,30,2,52.0,Corporativo,Siempre,0
+EMP0487,Finanzas,Senior,Bogotá,113,7,47,2,27.0,Corporativo,A veces,0
+EMP0488,RRHH,Semi-Senior,Cali,60,2,24,4,67.0,Personal,A veces,1
+EMP0489,Legal,Junior,Bogotá,11,3,36,3,71.0,Mixto,Siempre,0
+EMP0490,Marketing,Senior,Medellín,63,1,39,1,87.0,Mixto,A veces,0
+EMP0491,Ventas,Senior,Bogotá,21,1,31,4,63.0,Personal,Siempre,0
+EMP0492,Ventas,Senior,Bogotá,52,2,25,4,55.0,Corporativo,A veces,0
+EMP0493,RRHH,Junior,Bogotá,55,0,36,3,34.0,Personal,Siempre,0
+EMP0494,RRHH,Semi-Senior,Bogotá,117,4,38,1,84.0,Personal,Nunca,0
+EMP0495,Ventas,Semi-Senior,Medellín,26,3,45,3,59.0,Corporativo,Siempre,1
+EMP0496,TI,Junior,Cali,68,1,51,1,58.0,Corporativo,A veces,1
+EMP0497,Ventas,Directivo,Medellín,34,0,25,3,49.0,Corporativo,Siempre,0
+EMP0498,Finanzas,Junior,Medellín,52,2,30,4,48.0,Mixto,Siempre,0
+EMP0499,Legal,Directivo,Bogotá,112,6,52,4,68.0,Corporativo,A veces,0
+EMP0500,Legal,Semi-Senior,Barranquilla,82,5,43,0,34.0,Personal,Nunca,1
